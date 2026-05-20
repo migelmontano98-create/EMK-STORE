@@ -1,0 +1,106 @@
+body{
+background:#0D0D0D;
+color:white;
+font-family:Arial, Helvetica, sans-serif;
+margin:0;
+padding:0;
+}
+
+header{
+background:#111;
+padding:20px;
+text-align:center;
+border-bottom:3px solid #D4AF37;
+position:sticky;
+top:0;
+}
+
+h1{
+color:#D4AF37;
+font-size:40px;
+margin:10px;
+}
+
+nav{
+margin-top:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:15px;
+font-size:18px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#D4AF37;
+}
+
+section{
+text-align:center;
+padding:80px 20px;
+}
+
+h2{
+font-size:40px;
+color:#FFFFFF;
+}
+
+p{
+font-size:20px;
+color:#cccccc;
+}
+
+button{
+background:#D4AF37;
+color:black;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+}
+
+.hero{
+height:500px;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:linear-gradient(
+rgba(0,0,0,0.7),
+rgba(0,0,0,0.7)
+);
+}
+
+.categorias{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+.card{
+background:#1a1a1a;
+width:220px;
+padding:20px;
+border-radius:15px;
+box-shadow:0px 0px 10px black;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+border:2px solid #D4AF37;
+}
+
+.card h3{
+color:#D4AF37;
+}
